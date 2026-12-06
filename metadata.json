@@ -1,0 +1,6 @@
+{
+  "name": "LUMO+ — The Adaptive Task Companion",
+  "description": "Your capacity. Your pace. Your progress. An AI-powered adaptive productivity companion that shapes tasks and interface complexity around your current energy, focus, time, and starting difficulty.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
