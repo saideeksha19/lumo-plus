@@ -23,6 +23,26 @@ At the core of LUMO+ is the **Adaptive Capacity Engine**: an explainable, client
 
 ---
 
+## Application Preview
+
+### LUMO+ Screenshots
+
+![LUMO+ Screenshot 1](docs/screenshots/Screenshot%202026-12-25%20121742.png)
+
+![LUMO+ Screenshot 2](docs/screenshots/Screenshot%202026-12-25%20122010.png)
+
+![LUMO+ Screenshot 3](docs/screenshots/Screenshot%202026-12-25%20122209.png)
+
+![LUMO+ Screenshot 4](docs/screenshots/Screenshot%202026-12-25%20122318.png)
+
+![LUMO+ Screenshot 5](docs/screenshots/Screenshot%202026-12-25%20122356.png)
+
+## Demo Video
+
+Watch the LUMO+ application walkthrough:
+
+[Watch LUMO+ Demo on YouTube](https://youtu.be/fh0oINBGXSk)
+
 ## Core Features
 
 - **3D Brown Leather Journal Homepage & Page-Turning Walkthrough**: Opens from a tactile closed brown leather hardcover on an antique desk into a two-page cream parchment notebook with a live **Adaptive Capacity Engine** planner, a five-spread scroll-driven 3D **How It Works** page-turning experience (*Brain Dump*, *Check In*, *Adaptive Engine*, *One Small Step*, *Keep Moving*), physical desk-insert feature cards, and inside-back-cover navigation.
