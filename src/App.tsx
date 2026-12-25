@@ -1,15 +1,15 @@
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { lazy, Suspense, useCallback, useEffect, useMemo, useState } from 'react';
 import { LayoutShell } from './components/LayoutShell';
 import { applyCapacitySwitch, buildAdaptivePlan } from './engine/adaptiveEngine';
-import { AccessibilityPage } from './pages/AccessibilityPage';
-import { BrainDumpPage } from './pages/BrainDumpPage';
-import { CheckInPage } from './pages/CheckInPage';
-import { DashboardPage } from './pages/DashboardPage';
-import { FocusWorkspacePage } from './pages/FocusWorkspacePage';
-import { HistoryPage } from './pages/HistoryPage';
+const AccessibilityPage = lazy(() => import('./pages/AccessibilityPage').then(m => ({ default: m.AccessibilityPage })));
+const BrainDumpPage = lazy(() => import('./pages/BrainDumpPage').then(m => ({ default: m.BrainDumpPage })));
+const CheckInPage = lazy(() => import('./pages/CheckInPage').then(m => ({ default: m.CheckInPage })));
+const DashboardPage = lazy(() => import('./pages/DashboardPage').then(m => ({ default: m.DashboardPage })));
+const FocusWorkspacePage = lazy(() => import('./pages/FocusWorkspacePage').then(m => ({ default: m.FocusWorkspacePage })));
+const HistoryPage = lazy(() => import('./pages/HistoryPage').then(m => ({ default: m.HistoryPage })));
 import { HomePage } from './pages/HomePage';
 import { OnboardingPage } from './pages/OnboardingPage';
-import { TaskDetailPage } from './pages/TaskDetailPage';
+const TaskDetailPage = lazy(() => import('./pages/TaskDetailPage').then(m => ({ default: m.TaskDetailPage })));
 import {
   createStarterTasks,
   DEFAULT_ACCESSIBILITY,
@@ -487,6 +487,7 @@ export default function App() {
       }}
       accessibility={accessibility}
     >
+      <Suspense fallback={<div className="p-6 text-center">Loading LUMO+...</div>}>
       {currentPage === 'dashboard' && (
         <DashboardPage
           plan={adaptivePlan}
@@ -589,6 +590,7 @@ export default function App() {
           onClearAllData={handleClearAllData}
         />
       )}
+      </Suspense>
     </LayoutShell>
   );
 }
